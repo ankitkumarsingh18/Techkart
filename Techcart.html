@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechKart - Online Shopping</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="TechKart.css">
+</head>
+
+<body>
+
+    <header class="pro-header">
+        <div class="header-top">
+            <a href="#" class="brand-logo"><span>TK</span> TechKart</a>
+
+            <div class="wide-search">
+                <span>🔍</span>
+                <input type="text" placeholder="Search iPhone, Sony headphones..." id="searchbar">
+                <button type="button" id="search-btn">Search</button>
+            </div>
+
+            <div class="header-actions">
+                <a href="#" class="action-item">🤍 Wishlist</a>
+                <a href="#" class="action-item">🛒 Cart <span class="count-pill" id="cart-count">0</span></a>
+                <a href="#" class="action-item">👤 Login</a>
+            </div>
+        </div>
+
+        <nav class="header-nav">
+            <div class="nav-inner">
+                <a href="#" class="active" data-category="all">Home</a>
+                <a href="#" data-category="mobile">Mobiles</a>
+                <a href="#" data-category="headphone">Headphones</a>
+                <a href="#" data-category="camera">Cameras</a>
+                <a href="#" data-category="shoes">Shoes</a>
+                <a href="#" data-category="deals">Top Deals</a>
+                <a href="#footer" data-category="contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-section">
+        <div id="product-container"></div>
+    </main>
+
+    <footer class="nova-footer" id="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>Tech<span>Kart</span></h2>
+                <p>Discover the latest trends in technology. Quality products, great prices and a better shopping
+                    experience.</p>
+                <div class="footer-social">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">YouTube</a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#">Home</a>
+                <a href="#">Products</a>
+                <a href="#">Categories</a>
+                <a href="#">About Us</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Customer Support</h3>
+                <a href="#footer">Contact Us</a>
+                <a href="#">FAQs</a>
+                <a href="#">Shipping Policy</a>
+                <a href="#">Return Policy</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Get In Touch</h3>
+                <p>Have questions? We're here to help.</p>
+                <p>Email: support@techkart.com</p>
+                <p>Online Shopping, Made Better.</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 TechKart. All Rights Reserved.</p>
+            <p>Designed for a better shopping experience.</p>
+        </div>
+    </footer>
+
+    <script src="products.js"></script>
+    <script src="TechKart.js"></script>
+</body>
+
+</html>
